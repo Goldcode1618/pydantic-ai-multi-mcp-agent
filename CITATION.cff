@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: "PydanticAI Multi-MCP Agent: ReAct AI Agent Orchestrating Multiple Model Context Protocol Servers"
+version: "1.0.0"
+date-released: "2026-12-27"
+message: "If you use this multi-MCP agent orchestration framework in your research, please cite this repository."
+type: software
+authors:
+  - family-names: "Wibisono"
+    given-names: "Ahmad Rifa'i"
+    orcid: "https://orcid.org/0009-0001-0120-5791"
+    affiliation: "Universitas Muhammadiyah Prof. DR. HAMKA (UHAMKA)"
+repository-code: "https://github.com/Goldcode1618/pydantic-ai-multi-mcp-agent"
+license: "Apache-2.0"
+keywords:
+  - "Agentic AI"
+  - "Model Context Protocol"
+  - "PydanticAI"
+  - "AMD ROCm"
+  - "ReAct Agent"
